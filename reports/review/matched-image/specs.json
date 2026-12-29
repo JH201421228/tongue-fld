@@ -1,0 +1,2702 @@
+{
+  "matched-image/first/r00-f0": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/first/r00-f0/inner0": {
+    "arm": "image-first",
+    "chosen_epoch": 32,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3048
+  },
+  "matched-image/first/r00-f0/inner1": {
+    "arm": "image-first",
+    "chosen_epoch": 28,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r00-f0/inner2": {
+    "arm": "image-first",
+    "chosen_epoch": 37,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r00-f0/refit0": {
+    "arm": "image-first",
+    "chosen_epoch": 32,
+    "duration": 32,
+    "evaluation_size": 1144,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4573
+  },
+  "matched-image/first/r00-f1": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/first/r00-f1/inner0": {
+    "arm": "image-first",
+    "chosen_epoch": 24,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3048
+  },
+  "matched-image/first/r00-f1/inner1": {
+    "arm": "image-first",
+    "chosen_epoch": 29,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r00-f1/inner2": {
+    "arm": "image-first",
+    "chosen_epoch": 29,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r00-f1/refit0": {
+    "arm": "image-first",
+    "chosen_epoch": 29,
+    "duration": 29,
+    "evaluation_size": 1144,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4573
+  },
+  "matched-image/first/r00-f2": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/first/r00-f2/inner0": {
+    "arm": "image-first",
+    "chosen_epoch": 26,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r00-f2/inner1": {
+    "arm": "image-first",
+    "chosen_epoch": 33,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r00-f2/inner2": {
+    "arm": "image-first",
+    "chosen_epoch": 26,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3050
+  },
+  "matched-image/first/r00-f2/refit0": {
+    "arm": "image-first",
+    "chosen_epoch": 26,
+    "duration": 26,
+    "evaluation_size": 1143,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4574
+  },
+  "matched-image/first/r00-f3": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/first/r00-f3/inner0": {
+    "arm": "image-first",
+    "chosen_epoch": 29,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r00-f3/inner1": {
+    "arm": "image-first",
+    "chosen_epoch": 29,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r00-f3/inner2": {
+    "arm": "image-first",
+    "chosen_epoch": 29,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3050
+  },
+  "matched-image/first/r00-f3/refit0": {
+    "arm": "image-first",
+    "chosen_epoch": 29,
+    "duration": 29,
+    "evaluation_size": 1143,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4574
+  },
+  "matched-image/first/r00-f4": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/first/r00-f4/inner0": {
+    "arm": "image-first",
+    "chosen_epoch": 34,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r00-f4/inner1": {
+    "arm": "image-first",
+    "chosen_epoch": 31,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r00-f4/inner2": {
+    "arm": "image-first",
+    "chosen_epoch": 29,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3050
+  },
+  "matched-image/first/r00-f4/refit0": {
+    "arm": "image-first",
+    "chosen_epoch": 31,
+    "duration": 31,
+    "evaluation_size": 1143,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4574
+  },
+  "matched-image/first/r01-f0": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/first/r01-f0/inner0": {
+    "arm": "image-first",
+    "chosen_epoch": 28,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3048
+  },
+  "matched-image/first/r01-f0/inner1": {
+    "arm": "image-first",
+    "chosen_epoch": 30,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r01-f0/inner2": {
+    "arm": "image-first",
+    "chosen_epoch": 34,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r01-f0/refit0": {
+    "arm": "image-first",
+    "chosen_epoch": 30,
+    "duration": 30,
+    "evaluation_size": 1144,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4573
+  },
+  "matched-image/first/r01-f1": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/first/r01-f1/inner0": {
+    "arm": "image-first",
+    "chosen_epoch": 31,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3048
+  },
+  "matched-image/first/r01-f1/inner1": {
+    "arm": "image-first",
+    "chosen_epoch": 33,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r01-f1/inner2": {
+    "arm": "image-first",
+    "chosen_epoch": 27,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r01-f1/refit0": {
+    "arm": "image-first",
+    "chosen_epoch": 31,
+    "duration": 31,
+    "evaluation_size": 1144,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4573
+  },
+  "matched-image/first/r01-f2": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/first/r01-f2/inner0": {
+    "arm": "image-first",
+    "chosen_epoch": 26,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r01-f2/inner1": {
+    "arm": "image-first",
+    "chosen_epoch": 31,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r01-f2/inner2": {
+    "arm": "image-first",
+    "chosen_epoch": 31,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3050
+  },
+  "matched-image/first/r01-f2/refit0": {
+    "arm": "image-first",
+    "chosen_epoch": 31,
+    "duration": 31,
+    "evaluation_size": 1143,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4574
+  },
+  "matched-image/first/r01-f3": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/first/r01-f3/inner0": {
+    "arm": "image-first",
+    "chosen_epoch": 40,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r01-f3/inner1": {
+    "arm": "image-first",
+    "chosen_epoch": 32,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r01-f3/inner2": {
+    "arm": "image-first",
+    "chosen_epoch": 31,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3050
+  },
+  "matched-image/first/r01-f3/refit0": {
+    "arm": "image-first",
+    "chosen_epoch": 32,
+    "duration": 32,
+    "evaluation_size": 1143,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4574
+  },
+  "matched-image/first/r01-f4": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/first/r01-f4/inner0": {
+    "arm": "image-first",
+    "chosen_epoch": 34,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r01-f4/inner1": {
+    "arm": "image-first",
+    "chosen_epoch": 35,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r01-f4/inner2": {
+    "arm": "image-first",
+    "chosen_epoch": 30,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3050
+  },
+  "matched-image/first/r01-f4/refit0": {
+    "arm": "image-first",
+    "chosen_epoch": 34,
+    "duration": 34,
+    "evaluation_size": 1143,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4574
+  },
+  "matched-image/first/r02-f0": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/first/r02-f0/inner0": {
+    "arm": "image-first",
+    "chosen_epoch": 33,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3048
+  },
+  "matched-image/first/r02-f0/inner1": {
+    "arm": "image-first",
+    "chosen_epoch": 30,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r02-f0/inner2": {
+    "arm": "image-first",
+    "chosen_epoch": 31,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r02-f0/refit0": {
+    "arm": "image-first",
+    "chosen_epoch": 31,
+    "duration": 31,
+    "evaluation_size": 1144,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4573
+  },
+  "matched-image/first/r02-f1": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/first/r02-f1/inner0": {
+    "arm": "image-first",
+    "chosen_epoch": 29,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3048
+  },
+  "matched-image/first/r02-f1/inner1": {
+    "arm": "image-first",
+    "chosen_epoch": 32,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r02-f1/inner2": {
+    "arm": "image-first",
+    "chosen_epoch": 30,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r02-f1/refit0": {
+    "arm": "image-first",
+    "chosen_epoch": 30,
+    "duration": 30,
+    "evaluation_size": 1144,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4573
+  },
+  "matched-image/first/r02-f2": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/first/r02-f2/inner0": {
+    "arm": "image-first",
+    "chosen_epoch": 31,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r02-f2/inner1": {
+    "arm": "image-first",
+    "chosen_epoch": 28,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r02-f2/inner2": {
+    "arm": "image-first",
+    "chosen_epoch": 34,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3050
+  },
+  "matched-image/first/r02-f2/refit0": {
+    "arm": "image-first",
+    "chosen_epoch": 31,
+    "duration": 31,
+    "evaluation_size": 1143,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4574
+  },
+  "matched-image/first/r02-f3": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/first/r02-f3/inner0": {
+    "arm": "image-first",
+    "chosen_epoch": 31,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r02-f3/inner1": {
+    "arm": "image-first",
+    "chosen_epoch": 47,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r02-f3/inner2": {
+    "arm": "image-first",
+    "chosen_epoch": 27,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3050
+  },
+  "matched-image/first/r02-f3/refit0": {
+    "arm": "image-first",
+    "chosen_epoch": 31,
+    "duration": 31,
+    "evaluation_size": 1143,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4574
+  },
+  "matched-image/first/r02-f4": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/first/r02-f4/inner0": {
+    "arm": "image-first",
+    "chosen_epoch": 29,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r02-f4/inner1": {
+    "arm": "image-first",
+    "chosen_epoch": 36,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/first/r02-f4/inner2": {
+    "arm": "image-first",
+    "chosen_epoch": 28,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3050
+  },
+  "matched-image/first/r02-f4/refit0": {
+    "arm": "image-first",
+    "chosen_epoch": 29,
+    "duration": 29,
+    "evaluation_size": 1143,
+    "seed": 20260721,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4574
+  },
+  "matched-image/second/r00-f0": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/second/r00-f0/inner0": {
+    "arm": "image-second",
+    "chosen_epoch": 33,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3048
+  },
+  "matched-image/second/r00-f0/inner1": {
+    "arm": "image-second",
+    "chosen_epoch": 26,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r00-f0/inner2": {
+    "arm": "image-second",
+    "chosen_epoch": 30,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r00-f0/refit0": {
+    "arm": "image-second",
+    "chosen_epoch": 30,
+    "duration": 30,
+    "evaluation_size": 1144,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4573
+  },
+  "matched-image/second/r00-f1": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/second/r00-f1/inner0": {
+    "arm": "image-second",
+    "chosen_epoch": 27,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3048
+  },
+  "matched-image/second/r00-f1/inner1": {
+    "arm": "image-second",
+    "chosen_epoch": 28,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r00-f1/inner2": {
+    "arm": "image-second",
+    "chosen_epoch": 25,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r00-f1/refit0": {
+    "arm": "image-second",
+    "chosen_epoch": 27,
+    "duration": 27,
+    "evaluation_size": 1144,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4573
+  },
+  "matched-image/second/r00-f2": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/second/r00-f2/inner0": {
+    "arm": "image-second",
+    "chosen_epoch": 31,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r00-f2/inner1": {
+    "arm": "image-second",
+    "chosen_epoch": 31,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r00-f2/inner2": {
+    "arm": "image-second",
+    "chosen_epoch": 26,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3050
+  },
+  "matched-image/second/r00-f2/refit0": {
+    "arm": "image-second",
+    "chosen_epoch": 31,
+    "duration": 31,
+    "evaluation_size": 1143,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4574
+  },
+  "matched-image/second/r00-f3": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/second/r00-f3/inner0": {
+    "arm": "image-second",
+    "chosen_epoch": 29,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r00-f3/inner1": {
+    "arm": "image-second",
+    "chosen_epoch": 31,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r00-f3/inner2": {
+    "arm": "image-second",
+    "chosen_epoch": 26,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3050
+  },
+  "matched-image/second/r00-f3/refit0": {
+    "arm": "image-second",
+    "chosen_epoch": 29,
+    "duration": 29,
+    "evaluation_size": 1143,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4574
+  },
+  "matched-image/second/r00-f4": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/second/r00-f4/inner0": {
+    "arm": "image-second",
+    "chosen_epoch": 30,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r00-f4/inner1": {
+    "arm": "image-second",
+    "chosen_epoch": 30,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r00-f4/inner2": {
+    "arm": "image-second",
+    "chosen_epoch": 32,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3050
+  },
+  "matched-image/second/r00-f4/refit0": {
+    "arm": "image-second",
+    "chosen_epoch": 30,
+    "duration": 30,
+    "evaluation_size": 1143,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4574
+  },
+  "matched-image/second/r01-f0": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/second/r01-f0/inner0": {
+    "arm": "image-second",
+    "chosen_epoch": 30,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3048
+  },
+  "matched-image/second/r01-f0/inner1": {
+    "arm": "image-second",
+    "chosen_epoch": 30,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r01-f0/inner2": {
+    "arm": "image-second",
+    "chosen_epoch": 40,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r01-f0/refit0": {
+    "arm": "image-second",
+    "chosen_epoch": 30,
+    "duration": 30,
+    "evaluation_size": 1144,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4573
+  },
+  "matched-image/second/r01-f1": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/second/r01-f1/inner0": {
+    "arm": "image-second",
+    "chosen_epoch": 31,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3048
+  },
+  "matched-image/second/r01-f1/inner1": {
+    "arm": "image-second",
+    "chosen_epoch": 29,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r01-f1/inner2": {
+    "arm": "image-second",
+    "chosen_epoch": 27,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r01-f1/refit0": {
+    "arm": "image-second",
+    "chosen_epoch": 29,
+    "duration": 29,
+    "evaluation_size": 1144,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4573
+  },
+  "matched-image/second/r01-f2": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/second/r01-f2/inner0": {
+    "arm": "image-second",
+    "chosen_epoch": 33,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r01-f2/inner1": {
+    "arm": "image-second",
+    "chosen_epoch": 28,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r01-f2/inner2": {
+    "arm": "image-second",
+    "chosen_epoch": 30,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3050
+  },
+  "matched-image/second/r01-f2/refit0": {
+    "arm": "image-second",
+    "chosen_epoch": 30,
+    "duration": 30,
+    "evaluation_size": 1143,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4574
+  },
+  "matched-image/second/r01-f3": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/second/r01-f3/inner0": {
+    "arm": "image-second",
+    "chosen_epoch": 36,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r01-f3/inner1": {
+    "arm": "image-second",
+    "chosen_epoch": 26,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r01-f3/inner2": {
+    "arm": "image-second",
+    "chosen_epoch": 32,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3050
+  },
+  "matched-image/second/r01-f3/refit0": {
+    "arm": "image-second",
+    "chosen_epoch": 32,
+    "duration": 32,
+    "evaluation_size": 1143,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4574
+  },
+  "matched-image/second/r01-f4": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/second/r01-f4/inner0": {
+    "arm": "image-second",
+    "chosen_epoch": 24,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r01-f4/inner1": {
+    "arm": "image-second",
+    "chosen_epoch": 30,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r01-f4/inner2": {
+    "arm": "image-second",
+    "chosen_epoch": 32,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3050
+  },
+  "matched-image/second/r01-f4/refit0": {
+    "arm": "image-second",
+    "chosen_epoch": 30,
+    "duration": 30,
+    "evaluation_size": 1143,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4574
+  },
+  "matched-image/second/r02-f0": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/second/r02-f0/inner0": {
+    "arm": "image-second",
+    "chosen_epoch": 31,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3048
+  },
+  "matched-image/second/r02-f0/inner1": {
+    "arm": "image-second",
+    "chosen_epoch": 32,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r02-f0/inner2": {
+    "arm": "image-second",
+    "chosen_epoch": 23,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r02-f0/refit0": {
+    "arm": "image-second",
+    "chosen_epoch": 31,
+    "duration": 31,
+    "evaluation_size": 1144,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4573
+  },
+  "matched-image/second/r02-f1": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/second/r02-f1/inner0": {
+    "arm": "image-second",
+    "chosen_epoch": 33,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3048
+  },
+  "matched-image/second/r02-f1/inner1": {
+    "arm": "image-second",
+    "chosen_epoch": 30,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r02-f1/inner2": {
+    "arm": "image-second",
+    "chosen_epoch": 36,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r02-f1/refit0": {
+    "arm": "image-second",
+    "chosen_epoch": 33,
+    "duration": 33,
+    "evaluation_size": 1144,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4573
+  },
+  "matched-image/second/r02-f2": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/second/r02-f2/inner0": {
+    "arm": "image-second",
+    "chosen_epoch": 33,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r02-f2/inner1": {
+    "arm": "image-second",
+    "chosen_epoch": 26,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r02-f2/inner2": {
+    "arm": "image-second",
+    "chosen_epoch": 31,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3050
+  },
+  "matched-image/second/r02-f2/refit0": {
+    "arm": "image-second",
+    "chosen_epoch": 31,
+    "duration": 31,
+    "evaluation_size": 1143,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4574
+  },
+  "matched-image/second/r02-f3": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/second/r02-f3/inner0": {
+    "arm": "image-second",
+    "chosen_epoch": 32,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r02-f3/inner1": {
+    "arm": "image-second",
+    "chosen_epoch": 41,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r02-f3/inner2": {
+    "arm": "image-second",
+    "chosen_epoch": 26,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3050
+  },
+  "matched-image/second/r02-f3/refit0": {
+    "arm": "image-second",
+    "chosen_epoch": 32,
+    "duration": 32,
+    "evaluation_size": 1143,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4574
+  },
+  "matched-image/second/r02-f4": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/second/r02-f4/inner0": {
+    "arm": "image-second",
+    "chosen_epoch": 26,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r02-f4/inner1": {
+    "arm": "image-second",
+    "chosen_epoch": 26,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/second/r02-f4/inner2": {
+    "arm": "image-second",
+    "chosen_epoch": 22,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3050
+  },
+  "matched-image/second/r02-f4/refit0": {
+    "arm": "image-second",
+    "chosen_epoch": 26,
+    "duration": 26,
+    "evaluation_size": 1143,
+    "seed": 20260731,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4574
+  },
+  "matched-image/third/r00-f0": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/third/r00-f0/inner0": {
+    "arm": "image-third",
+    "chosen_epoch": 29,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3048
+  },
+  "matched-image/third/r00-f0/inner1": {
+    "arm": "image-third",
+    "chosen_epoch": 27,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r00-f0/inner2": {
+    "arm": "image-third",
+    "chosen_epoch": 29,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r00-f0/refit0": {
+    "arm": "image-third",
+    "chosen_epoch": 29,
+    "duration": 29,
+    "evaluation_size": 1144,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4573
+  },
+  "matched-image/third/r00-f1": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/third/r00-f1/inner0": {
+    "arm": "image-third",
+    "chosen_epoch": 29,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3048
+  },
+  "matched-image/third/r00-f1/inner1": {
+    "arm": "image-third",
+    "chosen_epoch": 27,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r00-f1/inner2": {
+    "arm": "image-third",
+    "chosen_epoch": 35,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r00-f1/refit0": {
+    "arm": "image-third",
+    "chosen_epoch": 29,
+    "duration": 29,
+    "evaluation_size": 1144,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4573
+  },
+  "matched-image/third/r00-f2": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/third/r00-f2/inner0": {
+    "arm": "image-third",
+    "chosen_epoch": 32,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r00-f2/inner1": {
+    "arm": "image-third",
+    "chosen_epoch": 35,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r00-f2/inner2": {
+    "arm": "image-third",
+    "chosen_epoch": 28,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3050
+  },
+  "matched-image/third/r00-f2/refit0": {
+    "arm": "image-third",
+    "chosen_epoch": 32,
+    "duration": 32,
+    "evaluation_size": 1143,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4574
+  },
+  "matched-image/third/r00-f3": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/third/r00-f3/inner0": {
+    "arm": "image-third",
+    "chosen_epoch": 5,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r00-f3/inner1": {
+    "arm": "image-third",
+    "chosen_epoch": 35,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r00-f3/inner2": {
+    "arm": "image-third",
+    "chosen_epoch": 40,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3050
+  },
+  "matched-image/third/r00-f3/refit0": {
+    "arm": "image-third",
+    "chosen_epoch": 35,
+    "duration": 35,
+    "evaluation_size": 1143,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4574
+  },
+  "matched-image/third/r00-f4": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/third/r00-f4/inner0": {
+    "arm": "image-third",
+    "chosen_epoch": 34,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r00-f4/inner1": {
+    "arm": "image-third",
+    "chosen_epoch": 31,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r00-f4/inner2": {
+    "arm": "image-third",
+    "chosen_epoch": 26,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3050
+  },
+  "matched-image/third/r00-f4/refit0": {
+    "arm": "image-third",
+    "chosen_epoch": 31,
+    "duration": 31,
+    "evaluation_size": 1143,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4574
+  },
+  "matched-image/third/r01-f0": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/third/r01-f0/inner0": {
+    "arm": "image-third",
+    "chosen_epoch": 39,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3048
+  },
+  "matched-image/third/r01-f0/inner1": {
+    "arm": "image-third",
+    "chosen_epoch": 33,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r01-f0/inner2": {
+    "arm": "image-third",
+    "chosen_epoch": 28,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r01-f0/refit0": {
+    "arm": "image-third",
+    "chosen_epoch": 33,
+    "duration": 33,
+    "evaluation_size": 1144,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4573
+  },
+  "matched-image/third/r01-f1": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/third/r01-f1/inner0": {
+    "arm": "image-third",
+    "chosen_epoch": 26,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3048
+  },
+  "matched-image/third/r01-f1/inner1": {
+    "arm": "image-third",
+    "chosen_epoch": 33,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r01-f1/inner2": {
+    "arm": "image-third",
+    "chosen_epoch": 25,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r01-f1/refit0": {
+    "arm": "image-third",
+    "chosen_epoch": 26,
+    "duration": 26,
+    "evaluation_size": 1144,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4573
+  },
+  "matched-image/third/r01-f2": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/third/r01-f2/inner0": {
+    "arm": "image-third",
+    "chosen_epoch": 37,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r01-f2/inner1": {
+    "arm": "image-third",
+    "chosen_epoch": 33,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r01-f2/inner2": {
+    "arm": "image-third",
+    "chosen_epoch": 31,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3050
+  },
+  "matched-image/third/r01-f2/refit0": {
+    "arm": "image-third",
+    "chosen_epoch": 33,
+    "duration": 33,
+    "evaluation_size": 1143,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4574
+  },
+  "matched-image/third/r01-f3": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/third/r01-f3/inner0": {
+    "arm": "image-third",
+    "chosen_epoch": 35,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r01-f3/inner1": {
+    "arm": "image-third",
+    "chosen_epoch": 29,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r01-f3/inner2": {
+    "arm": "image-third",
+    "chosen_epoch": 29,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3050
+  },
+  "matched-image/third/r01-f3/refit0": {
+    "arm": "image-third",
+    "chosen_epoch": 29,
+    "duration": 29,
+    "evaluation_size": 1143,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4574
+  },
+  "matched-image/third/r01-f4": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/third/r01-f4/inner0": {
+    "arm": "image-third",
+    "chosen_epoch": 25,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r01-f4/inner1": {
+    "arm": "image-third",
+    "chosen_epoch": 33,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r01-f4/inner2": {
+    "arm": "image-third",
+    "chosen_epoch": 31,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3050
+  },
+  "matched-image/third/r01-f4/refit0": {
+    "arm": "image-third",
+    "chosen_epoch": 31,
+    "duration": 31,
+    "evaluation_size": 1143,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4574
+  },
+  "matched-image/third/r02-f0": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/third/r02-f0/inner0": {
+    "arm": "image-third",
+    "chosen_epoch": 36,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3048
+  },
+  "matched-image/third/r02-f0/inner1": {
+    "arm": "image-third",
+    "chosen_epoch": 28,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r02-f0/inner2": {
+    "arm": "image-third",
+    "chosen_epoch": 23,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r02-f0/refit0": {
+    "arm": "image-third",
+    "chosen_epoch": 28,
+    "duration": 28,
+    "evaluation_size": 1144,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4573
+  },
+  "matched-image/third/r02-f1": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/third/r02-f1/inner0": {
+    "arm": "image-third",
+    "chosen_epoch": 32,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3048
+  },
+  "matched-image/third/r02-f1/inner1": {
+    "arm": "image-third",
+    "chosen_epoch": 29,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r02-f1/inner2": {
+    "arm": "image-third",
+    "chosen_epoch": 30,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r02-f1/refit0": {
+    "arm": "image-third",
+    "chosen_epoch": 30,
+    "duration": 30,
+    "evaluation_size": 1144,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4573
+  },
+  "matched-image/third/r02-f2": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/third/r02-f2/inner0": {
+    "arm": "image-third",
+    "chosen_epoch": 32,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r02-f2/inner1": {
+    "arm": "image-third",
+    "chosen_epoch": 27,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r02-f2/inner2": {
+    "arm": "image-third",
+    "chosen_epoch": 36,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3050
+  },
+  "matched-image/third/r02-f2/refit0": {
+    "arm": "image-third",
+    "chosen_epoch": 32,
+    "duration": 32,
+    "evaluation_size": 1143,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4574
+  },
+  "matched-image/third/r02-f3": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/third/r02-f3/inner0": {
+    "arm": "image-third",
+    "chosen_epoch": 32,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r02-f3/inner1": {
+    "arm": "image-third",
+    "chosen_epoch": 37,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r02-f3/inner2": {
+    "arm": "image-third",
+    "chosen_epoch": 35,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3050
+  },
+  "matched-image/third/r02-f3/refit0": {
+    "arm": "image-third",
+    "chosen_epoch": 35,
+    "duration": 35,
+    "evaluation_size": 1143,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4574
+  },
+  "matched-image/third/r02-f4": {
+    "backbone": "convnext_tiny.in12k_ft_in1k",
+    "cache": {
+      "raw": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+      "sha256": "998f300b91b443cc819f1ce5658c5b7339e12540a9f8d15b67793f0c420846e9"
+    },
+    "cuda": "12.8",
+    "gpu": "NVIDIA B200",
+    "modality": "image-only",
+    "numpy": "2.1.3",
+    "pillow": "11.3.0",
+    "python": "3.12.13",
+    "sklearn": "1.7.2",
+    "sources": {
+      "reports/cohort-audit.json": "fb7519d8ffa22581dad3e56ec7dc93c7575e29979ec0e88dc774a49306ac28ee",
+      "study/restored.py": "ac1279b64e3d63f22a381f4afcba679a607aa2339eb4175da0f33e6b30ff6739",
+      "study/restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "study/restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801"
+    },
+    "timm": "1.0.22",
+    "torch": "2.11.0+cu128",
+    "torchvision": "0.26.0+cu128",
+    "weights": "a1aefa409b513cf209b085424eb3efffe4e4a9f511491bc2c12ea35209e6bb95"
+  },
+  "matched-image/third/r02-f4/inner0": {
+    "arm": "image-third",
+    "chosen_epoch": 30,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r02-f4/inner1": {
+    "arm": "image-third",
+    "chosen_epoch": 30,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3049
+  },
+  "matched-image/third/r02-f4/inner2": {
+    "arm": "image-third",
+    "chosen_epoch": 27,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 3050
+  },
+  "matched-image/third/r02-f4/refit0": {
+    "arm": "image-third",
+    "chosen_epoch": 30,
+    "duration": 30,
+    "evaluation_size": 1143,
+    "seed": 20260741,
+    "signature": "17d11c75d603225a7d938ad7a79c77edf0944bec603281c4eca31b416d603df2",
+    "training_size": 4574
+  }
+}

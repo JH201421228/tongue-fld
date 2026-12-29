@@ -1,0 +1,19 @@
+{
+  "distinct": {
+    "bytes": 5480,
+    "bytes_per_pixel": 5715,
+    "density_x": 1,
+    "density_y": 1,
+    "exif_present": 1,
+    "height": 482,
+    "icc_present": 1,
+    "jfif_unit": 1,
+    "progressive": 1,
+    "quant_chroma_mean": 1,
+    "quant_luma_mean": 1,
+    "subsampling": 1,
+    "width": 388
+  },
+  "hue": "Circular degrees on 224px foreground, max RGB >10 and saturation >0.",
+  "quantisation_table_sets": 1
+}

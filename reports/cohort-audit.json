@@ -1,0 +1,18 @@
+{
+  "n": 5717,
+  "positive": 2027,
+  "negative": 3690,
+  "csv_lf_sha256": "49bd8875bd39b08b59445a88fd2e685c34265c5279b7320bd4a596e79aabdd19",
+  "csv_file_sha256": "4c84df9aaed438ad5240096193177702a4df79045f851a661e0ef31b5df9fc61",
+  "image_inventory_sha256": "a27378604101dbd96e39550a049bacd7989327ead9ad45999b75c382893c02d0",
+  "exact_duplicate_records": 0,
+  "additional_near_duplicate_group_merges": 0,
+  "groups": 5717,
+  "largest_group": 1,
+  "mixed_label_groups": 0,
+  "outer_sha256": "abc5f60a9c830e1321f141caaa9e4959b0795023e5347b16990c852c2872f407",
+  "inner_sha256": "a1768be57eab11743bb270768ad34ce0cd5334653a855d85fa8a8461ddb6dc48",
+  "repetitions": 10,
+  "outer_folds": 5,
+  "inner_folds": 3
+}

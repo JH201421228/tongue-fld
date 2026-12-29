@@ -1,0 +1,20 @@
+{
+  "basis": "Inferred by concordance of all four cells. No direct codebook or author confirmation.",
+  "mapping": {
+    "_1": {
+      "label": "Male",
+      "negative": 1219,
+      "positive": 918,
+      "total": 2137
+    },
+    "_2": {
+      "label": "Female",
+      "negative": 2471,
+      "positive": 1109,
+      "total": 3580
+    }
+  },
+  "revision": "ab9806bfa951034a65748e250a7393eaf5349513",
+  "sha256": "4fd08ae114dc188b8ae291817a6176db4d7790ed1212e8fa1e3a25553fcdeb15",
+  "source": "Gao et al., Supplementary Table A1"
+}

@@ -1,0 +1,2252 @@
+{
+  "matched-clinical/first/r00-f0": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/first/r00-f0/inner0": {
+    "arm": "first",
+    "chosen_epoch": 23,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3048
+  },
+  "matched-clinical/first/r00-f0/inner1": {
+    "arm": "first",
+    "chosen_epoch": 92,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r00-f0/inner2": {
+    "arm": "first",
+    "chosen_epoch": 28,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r00-f0/refit0": {
+    "arm": "first",
+    "chosen_epoch": 28,
+    "duration": 28,
+    "evaluation_size": 1144,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4573
+  },
+  "matched-clinical/first/r00-f1": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/first/r00-f1/inner0": {
+    "arm": "first",
+    "chosen_epoch": 64,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3048
+  },
+  "matched-clinical/first/r00-f1/inner1": {
+    "arm": "first",
+    "chosen_epoch": 22,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r00-f1/inner2": {
+    "arm": "first",
+    "chosen_epoch": 46,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r00-f1/refit0": {
+    "arm": "first",
+    "chosen_epoch": 46,
+    "duration": 46,
+    "evaluation_size": 1144,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4573
+  },
+  "matched-clinical/first/r00-f2": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/first/r00-f2/inner0": {
+    "arm": "first",
+    "chosen_epoch": 38,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r00-f2/inner1": {
+    "arm": "first",
+    "chosen_epoch": 39,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r00-f2/inner2": {
+    "arm": "first",
+    "chosen_epoch": 81,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3050
+  },
+  "matched-clinical/first/r00-f2/refit0": {
+    "arm": "first",
+    "chosen_epoch": 39,
+    "duration": 39,
+    "evaluation_size": 1143,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4574
+  },
+  "matched-clinical/first/r00-f3": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/first/r00-f3/inner0": {
+    "arm": "first",
+    "chosen_epoch": 49,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r00-f3/inner1": {
+    "arm": "first",
+    "chosen_epoch": 26,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r00-f3/inner2": {
+    "arm": "first",
+    "chosen_epoch": 43,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3050
+  },
+  "matched-clinical/first/r00-f3/refit0": {
+    "arm": "first",
+    "chosen_epoch": 43,
+    "duration": 43,
+    "evaluation_size": 1143,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4574
+  },
+  "matched-clinical/first/r00-f4": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/first/r00-f4/inner0": {
+    "arm": "first",
+    "chosen_epoch": 87,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r00-f4/inner1": {
+    "arm": "first",
+    "chosen_epoch": 65,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r00-f4/inner2": {
+    "arm": "first",
+    "chosen_epoch": 30,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3050
+  },
+  "matched-clinical/first/r00-f4/refit0": {
+    "arm": "first",
+    "chosen_epoch": 65,
+    "duration": 65,
+    "evaluation_size": 1143,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4574
+  },
+  "matched-clinical/first/r01-f0": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/first/r01-f0/inner0": {
+    "arm": "first",
+    "chosen_epoch": 70,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3048
+  },
+  "matched-clinical/first/r01-f0/inner1": {
+    "arm": "first",
+    "chosen_epoch": 35,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r01-f0/inner2": {
+    "arm": "first",
+    "chosen_epoch": 37,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r01-f0/refit0": {
+    "arm": "first",
+    "chosen_epoch": 37,
+    "duration": 37,
+    "evaluation_size": 1144,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4573
+  },
+  "matched-clinical/first/r01-f1": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/first/r01-f1/inner0": {
+    "arm": "first",
+    "chosen_epoch": 43,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3048
+  },
+  "matched-clinical/first/r01-f1/inner1": {
+    "arm": "first",
+    "chosen_epoch": 37,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r01-f1/inner2": {
+    "arm": "first",
+    "chosen_epoch": 60,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r01-f1/refit0": {
+    "arm": "first",
+    "chosen_epoch": 43,
+    "duration": 43,
+    "evaluation_size": 1144,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4573
+  },
+  "matched-clinical/first/r01-f2": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/first/r01-f2/inner0": {
+    "arm": "first",
+    "chosen_epoch": 73,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r01-f2/inner1": {
+    "arm": "first",
+    "chosen_epoch": 23,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r01-f2/inner2": {
+    "arm": "first",
+    "chosen_epoch": 89,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3050
+  },
+  "matched-clinical/first/r01-f2/refit0": {
+    "arm": "first",
+    "chosen_epoch": 73,
+    "duration": 73,
+    "evaluation_size": 1143,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4574
+  },
+  "matched-clinical/first/r01-f3": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/first/r01-f3/inner0": {
+    "arm": "first",
+    "chosen_epoch": 48,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r01-f3/inner1": {
+    "arm": "first",
+    "chosen_epoch": 58,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r01-f3/inner2": {
+    "arm": "first",
+    "chosen_epoch": 59,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3050
+  },
+  "matched-clinical/first/r01-f3/refit0": {
+    "arm": "first",
+    "chosen_epoch": 58,
+    "duration": 58,
+    "evaluation_size": 1143,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4574
+  },
+  "matched-clinical/first/r01-f4": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/first/r01-f4/inner0": {
+    "arm": "first",
+    "chosen_epoch": 24,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r01-f4/inner1": {
+    "arm": "first",
+    "chosen_epoch": 52,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r01-f4/inner2": {
+    "arm": "first",
+    "chosen_epoch": 89,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3050
+  },
+  "matched-clinical/first/r01-f4/refit0": {
+    "arm": "first",
+    "chosen_epoch": 52,
+    "duration": 52,
+    "evaluation_size": 1143,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4574
+  },
+  "matched-clinical/first/r02-f0": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/first/r02-f0/inner0": {
+    "arm": "first",
+    "chosen_epoch": 29,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3048
+  },
+  "matched-clinical/first/r02-f0/inner1": {
+    "arm": "first",
+    "chosen_epoch": 66,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r02-f0/inner2": {
+    "arm": "first",
+    "chosen_epoch": 69,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r02-f0/refit0": {
+    "arm": "first",
+    "chosen_epoch": 66,
+    "duration": 66,
+    "evaluation_size": 1144,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4573
+  },
+  "matched-clinical/first/r02-f1": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/first/r02-f1/inner0": {
+    "arm": "first",
+    "chosen_epoch": 32,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3048
+  },
+  "matched-clinical/first/r02-f1/inner1": {
+    "arm": "first",
+    "chosen_epoch": 28,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r02-f1/inner2": {
+    "arm": "first",
+    "chosen_epoch": 87,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r02-f1/refit0": {
+    "arm": "first",
+    "chosen_epoch": 32,
+    "duration": 32,
+    "evaluation_size": 1144,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4573
+  },
+  "matched-clinical/first/r02-f2": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/first/r02-f2/inner0": {
+    "arm": "first",
+    "chosen_epoch": 55,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r02-f2/inner1": {
+    "arm": "first",
+    "chosen_epoch": 30,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r02-f2/inner2": {
+    "arm": "first",
+    "chosen_epoch": 54,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3050
+  },
+  "matched-clinical/first/r02-f2/refit0": {
+    "arm": "first",
+    "chosen_epoch": 54,
+    "duration": 54,
+    "evaluation_size": 1143,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4574
+  },
+  "matched-clinical/first/r02-f3": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/first/r02-f3/inner0": {
+    "arm": "first",
+    "chosen_epoch": 35,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r02-f3/inner1": {
+    "arm": "first",
+    "chosen_epoch": 79,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r02-f3/inner2": {
+    "arm": "first",
+    "chosen_epoch": 53,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3050
+  },
+  "matched-clinical/first/r02-f3/refit0": {
+    "arm": "first",
+    "chosen_epoch": 53,
+    "duration": 53,
+    "evaluation_size": 1143,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4574
+  },
+  "matched-clinical/first/r02-f4": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/first/r02-f4/inner0": {
+    "arm": "first",
+    "chosen_epoch": 51,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r02-f4/inner1": {
+    "arm": "first",
+    "chosen_epoch": 58,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/first/r02-f4/inner2": {
+    "arm": "first",
+    "chosen_epoch": 50,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3050
+  },
+  "matched-clinical/first/r02-f4/refit0": {
+    "arm": "first",
+    "chosen_epoch": 51,
+    "duration": 51,
+    "evaluation_size": 1143,
+    "seed": 20260721,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4574
+  },
+  "matched-clinical/second/r00-f0": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/second/r00-f0/inner0": {
+    "arm": "second",
+    "chosen_epoch": 17,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3048
+  },
+  "matched-clinical/second/r00-f0/inner1": {
+    "arm": "second",
+    "chosen_epoch": 72,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r00-f0/inner2": {
+    "arm": "second",
+    "chosen_epoch": 27,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r00-f0/refit0": {
+    "arm": "second",
+    "chosen_epoch": 27,
+    "duration": 27,
+    "evaluation_size": 1144,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4573
+  },
+  "matched-clinical/second/r00-f1": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/second/r00-f1/inner0": {
+    "arm": "second",
+    "chosen_epoch": 51,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3048
+  },
+  "matched-clinical/second/r00-f1/inner1": {
+    "arm": "second",
+    "chosen_epoch": 19,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r00-f1/inner2": {
+    "arm": "second",
+    "chosen_epoch": 75,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r00-f1/refit0": {
+    "arm": "second",
+    "chosen_epoch": 51,
+    "duration": 51,
+    "evaluation_size": 1144,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4573
+  },
+  "matched-clinical/second/r00-f2": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/second/r00-f2/inner0": {
+    "arm": "second",
+    "chosen_epoch": 100,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r00-f2/inner1": {
+    "arm": "second",
+    "chosen_epoch": 64,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r00-f2/inner2": {
+    "arm": "second",
+    "chosen_epoch": 53,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3050
+  },
+  "matched-clinical/second/r00-f2/refit0": {
+    "arm": "second",
+    "chosen_epoch": 64,
+    "duration": 64,
+    "evaluation_size": 1143,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4574
+  },
+  "matched-clinical/second/r00-f3": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/second/r00-f3/inner0": {
+    "arm": "second",
+    "chosen_epoch": 31,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r00-f3/inner1": {
+    "arm": "second",
+    "chosen_epoch": 50,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r00-f3/inner2": {
+    "arm": "second",
+    "chosen_epoch": 58,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3050
+  },
+  "matched-clinical/second/r00-f3/refit0": {
+    "arm": "second",
+    "chosen_epoch": 50,
+    "duration": 50,
+    "evaluation_size": 1143,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4574
+  },
+  "matched-clinical/second/r00-f4": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/second/r00-f4/inner0": {
+    "arm": "second",
+    "chosen_epoch": 50,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r00-f4/inner1": {
+    "arm": "second",
+    "chosen_epoch": 53,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r00-f4/inner2": {
+    "arm": "second",
+    "chosen_epoch": 28,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3050
+  },
+  "matched-clinical/second/r00-f4/refit0": {
+    "arm": "second",
+    "chosen_epoch": 50,
+    "duration": 50,
+    "evaluation_size": 1143,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4574
+  },
+  "matched-clinical/second/r01-f0": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/second/r01-f0/inner0": {
+    "arm": "second",
+    "chosen_epoch": 26,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3048
+  },
+  "matched-clinical/second/r01-f0/inner1": {
+    "arm": "second",
+    "chosen_epoch": 55,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r01-f0/inner2": {
+    "arm": "second",
+    "chosen_epoch": 62,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r01-f0/refit0": {
+    "arm": "second",
+    "chosen_epoch": 55,
+    "duration": 55,
+    "evaluation_size": 1144,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4573
+  },
+  "matched-clinical/second/r01-f1": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/second/r01-f1/inner0": {
+    "arm": "second",
+    "chosen_epoch": 58,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3048
+  },
+  "matched-clinical/second/r01-f1/inner1": {
+    "arm": "second",
+    "chosen_epoch": 34,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r01-f1/inner2": {
+    "arm": "second",
+    "chosen_epoch": 54,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r01-f1/refit0": {
+    "arm": "second",
+    "chosen_epoch": 54,
+    "duration": 54,
+    "evaluation_size": 1144,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4573
+  },
+  "matched-clinical/second/r01-f2": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/second/r01-f2/inner0": {
+    "arm": "second",
+    "chosen_epoch": 43,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r01-f2/inner1": {
+    "arm": "second",
+    "chosen_epoch": 21,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r01-f2/inner2": {
+    "arm": "second",
+    "chosen_epoch": 49,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3050
+  },
+  "matched-clinical/second/r01-f2/refit0": {
+    "arm": "second",
+    "chosen_epoch": 43,
+    "duration": 43,
+    "evaluation_size": 1143,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4574
+  },
+  "matched-clinical/second/r01-f3": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/second/r01-f3/inner0": {
+    "arm": "second",
+    "chosen_epoch": 15,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r01-f3/inner1": {
+    "arm": "second",
+    "chosen_epoch": 48,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r01-f3/inner2": {
+    "arm": "second",
+    "chosen_epoch": 70,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3050
+  },
+  "matched-clinical/second/r01-f3/refit0": {
+    "arm": "second",
+    "chosen_epoch": 48,
+    "duration": 48,
+    "evaluation_size": 1143,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4574
+  },
+  "matched-clinical/second/r01-f4": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/second/r01-f4/inner0": {
+    "arm": "second",
+    "chosen_epoch": 14,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r01-f4/inner1": {
+    "arm": "second",
+    "chosen_epoch": 60,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r01-f4/inner2": {
+    "arm": "second",
+    "chosen_epoch": 38,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3050
+  },
+  "matched-clinical/second/r01-f4/refit0": {
+    "arm": "second",
+    "chosen_epoch": 38,
+    "duration": 38,
+    "evaluation_size": 1143,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4574
+  },
+  "matched-clinical/second/r02-f0": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/second/r02-f0/inner0": {
+    "arm": "second",
+    "chosen_epoch": 30,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3048
+  },
+  "matched-clinical/second/r02-f0/inner1": {
+    "arm": "second",
+    "chosen_epoch": 56,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r02-f0/inner2": {
+    "arm": "second",
+    "chosen_epoch": 31,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r02-f0/refit0": {
+    "arm": "second",
+    "chosen_epoch": 31,
+    "duration": 31,
+    "evaluation_size": 1144,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4573
+  },
+  "matched-clinical/second/r02-f1": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/second/r02-f1/inner0": {
+    "arm": "second",
+    "chosen_epoch": 71,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3048
+  },
+  "matched-clinical/second/r02-f1/inner1": {
+    "arm": "second",
+    "chosen_epoch": 30,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r02-f1/inner2": {
+    "arm": "second",
+    "chosen_epoch": 72,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r02-f1/refit0": {
+    "arm": "second",
+    "chosen_epoch": 71,
+    "duration": 71,
+    "evaluation_size": 1144,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4573
+  },
+  "matched-clinical/second/r02-f2": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/second/r02-f2/inner0": {
+    "arm": "second",
+    "chosen_epoch": 40,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r02-f2/inner1": {
+    "arm": "second",
+    "chosen_epoch": 63,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r02-f2/inner2": {
+    "arm": "second",
+    "chosen_epoch": 81,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3050
+  },
+  "matched-clinical/second/r02-f2/refit0": {
+    "arm": "second",
+    "chosen_epoch": 63,
+    "duration": 63,
+    "evaluation_size": 1143,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4574
+  },
+  "matched-clinical/second/r02-f3": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/second/r02-f3/inner0": {
+    "arm": "second",
+    "chosen_epoch": 26,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r02-f3/inner1": {
+    "arm": "second",
+    "chosen_epoch": 48,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r02-f3/inner2": {
+    "arm": "second",
+    "chosen_epoch": 34,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3050
+  },
+  "matched-clinical/second/r02-f3/refit0": {
+    "arm": "second",
+    "chosen_epoch": 34,
+    "duration": 34,
+    "evaluation_size": 1143,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4574
+  },
+  "matched-clinical/second/r02-f4": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/second/r02-f4/inner0": {
+    "arm": "second",
+    "chosen_epoch": 35,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r02-f4/inner1": {
+    "arm": "second",
+    "chosen_epoch": 64,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/second/r02-f4/inner2": {
+    "arm": "second",
+    "chosen_epoch": 58,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3050
+  },
+  "matched-clinical/second/r02-f4/refit0": {
+    "arm": "second",
+    "chosen_epoch": 58,
+    "duration": 58,
+    "evaluation_size": 1143,
+    "seed": 20260731,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4574
+  },
+  "matched-clinical/third/r00-f0": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/third/r00-f0/inner0": {
+    "arm": "third",
+    "chosen_epoch": 20,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3048
+  },
+  "matched-clinical/third/r00-f0/inner1": {
+    "arm": "third",
+    "chosen_epoch": 77,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r00-f0/inner2": {
+    "arm": "third",
+    "chosen_epoch": 31,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r00-f0/refit0": {
+    "arm": "third",
+    "chosen_epoch": 31,
+    "duration": 31,
+    "evaluation_size": 1144,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4573
+  },
+  "matched-clinical/third/r00-f1": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/third/r00-f1/inner0": {
+    "arm": "third",
+    "chosen_epoch": 35,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3048
+  },
+  "matched-clinical/third/r00-f1/inner1": {
+    "arm": "third",
+    "chosen_epoch": 23,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r00-f1/inner2": {
+    "arm": "third",
+    "chosen_epoch": 21,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r00-f1/refit0": {
+    "arm": "third",
+    "chosen_epoch": 23,
+    "duration": 23,
+    "evaluation_size": 1144,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4573
+  },
+  "matched-clinical/third/r00-f2": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/third/r00-f2/inner0": {
+    "arm": "third",
+    "chosen_epoch": 26,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r00-f2/inner1": {
+    "arm": "third",
+    "chosen_epoch": 31,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r00-f2/inner2": {
+    "arm": "third",
+    "chosen_epoch": 46,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3050
+  },
+  "matched-clinical/third/r00-f2/refit0": {
+    "arm": "third",
+    "chosen_epoch": 31,
+    "duration": 31,
+    "evaluation_size": 1143,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4574
+  },
+  "matched-clinical/third/r00-f3": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/third/r00-f3/inner0": {
+    "arm": "third",
+    "chosen_epoch": 47,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r00-f3/inner1": {
+    "arm": "third",
+    "chosen_epoch": 12,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r00-f3/inner2": {
+    "arm": "third",
+    "chosen_epoch": 71,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3050
+  },
+  "matched-clinical/third/r00-f3/refit0": {
+    "arm": "third",
+    "chosen_epoch": 47,
+    "duration": 47,
+    "evaluation_size": 1143,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4574
+  },
+  "matched-clinical/third/r00-f4": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/third/r00-f4/inner0": {
+    "arm": "third",
+    "chosen_epoch": 53,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r00-f4/inner1": {
+    "arm": "third",
+    "chosen_epoch": 30,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r00-f4/inner2": {
+    "arm": "third",
+    "chosen_epoch": 25,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3050
+  },
+  "matched-clinical/third/r00-f4/refit0": {
+    "arm": "third",
+    "chosen_epoch": 30,
+    "duration": 30,
+    "evaluation_size": 1143,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4574
+  },
+  "matched-clinical/third/r01-f0": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/third/r01-f0/inner0": {
+    "arm": "third",
+    "chosen_epoch": 30,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3048
+  },
+  "matched-clinical/third/r01-f0/inner1": {
+    "arm": "third",
+    "chosen_epoch": 36,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r01-f0/inner2": {
+    "arm": "third",
+    "chosen_epoch": 40,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r01-f0/refit0": {
+    "arm": "third",
+    "chosen_epoch": 36,
+    "duration": 36,
+    "evaluation_size": 1144,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4573
+  },
+  "matched-clinical/third/r01-f1": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/third/r01-f1/inner0": {
+    "arm": "third",
+    "chosen_epoch": 18,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3048
+  },
+  "matched-clinical/third/r01-f1/inner1": {
+    "arm": "third",
+    "chosen_epoch": 28,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r01-f1/inner2": {
+    "arm": "third",
+    "chosen_epoch": 94,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r01-f1/refit0": {
+    "arm": "third",
+    "chosen_epoch": 28,
+    "duration": 28,
+    "evaluation_size": 1144,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4573
+  },
+  "matched-clinical/third/r01-f2": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/third/r01-f2/inner0": {
+    "arm": "third",
+    "chosen_epoch": 82,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r01-f2/inner1": {
+    "arm": "third",
+    "chosen_epoch": 23,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r01-f2/inner2": {
+    "arm": "third",
+    "chosen_epoch": 46,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3050
+  },
+  "matched-clinical/third/r01-f2/refit0": {
+    "arm": "third",
+    "chosen_epoch": 46,
+    "duration": 46,
+    "evaluation_size": 1143,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4574
+  },
+  "matched-clinical/third/r01-f3": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/third/r01-f3/inner0": {
+    "arm": "third",
+    "chosen_epoch": 33,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r01-f3/inner1": {
+    "arm": "third",
+    "chosen_epoch": 84,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r01-f3/inner2": {
+    "arm": "third",
+    "chosen_epoch": 34,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3050
+  },
+  "matched-clinical/third/r01-f3/refit0": {
+    "arm": "third",
+    "chosen_epoch": 34,
+    "duration": 34,
+    "evaluation_size": 1143,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4574
+  },
+  "matched-clinical/third/r01-f4": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/third/r01-f4/inner0": {
+    "arm": "third",
+    "chosen_epoch": 14,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r01-f4/inner1": {
+    "arm": "third",
+    "chosen_epoch": 29,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r01-f4/inner2": {
+    "arm": "third",
+    "chosen_epoch": 43,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3050
+  },
+  "matched-clinical/third/r01-f4/refit0": {
+    "arm": "third",
+    "chosen_epoch": 29,
+    "duration": 29,
+    "evaluation_size": 1143,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4574
+  },
+  "matched-clinical/third/r02-f0": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/third/r02-f0/inner0": {
+    "arm": "third",
+    "chosen_epoch": 33,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3048
+  },
+  "matched-clinical/third/r02-f0/inner1": {
+    "arm": "third",
+    "chosen_epoch": 44,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r02-f0/inner2": {
+    "arm": "third",
+    "chosen_epoch": 45,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r02-f0/refit0": {
+    "arm": "third",
+    "chosen_epoch": 44,
+    "duration": 44,
+    "evaluation_size": 1144,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4573
+  },
+  "matched-clinical/third/r02-f1": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/third/r02-f1/inner0": {
+    "arm": "third",
+    "chosen_epoch": 84,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3048
+  },
+  "matched-clinical/third/r02-f1/inner1": {
+    "arm": "third",
+    "chosen_epoch": 15,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r02-f1/inner2": {
+    "arm": "third",
+    "chosen_epoch": 45,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r02-f1/refit0": {
+    "arm": "third",
+    "chosen_epoch": 45,
+    "duration": 45,
+    "evaluation_size": 1144,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4573
+  },
+  "matched-clinical/third/r02-f2": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/third/r02-f2/inner0": {
+    "arm": "third",
+    "chosen_epoch": 31,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r02-f2/inner1": {
+    "arm": "third",
+    "chosen_epoch": 95,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r02-f2/inner2": {
+    "arm": "third",
+    "chosen_epoch": 44,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3050
+  },
+  "matched-clinical/third/r02-f2/refit0": {
+    "arm": "third",
+    "chosen_epoch": 44,
+    "duration": 44,
+    "evaluation_size": 1143,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4574
+  },
+  "matched-clinical/third/r02-f3": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/third/r02-f3/inner0": {
+    "arm": "third",
+    "chosen_epoch": 36,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r02-f3/inner1": {
+    "arm": "third",
+    "chosen_epoch": 69,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r02-f3/inner2": {
+    "arm": "third",
+    "chosen_epoch": 28,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3050
+  },
+  "matched-clinical/third/r02-f3/refit0": {
+    "arm": "third",
+    "chosen_epoch": 36,
+    "duration": 36,
+    "evaluation_size": 1143,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4574
+  },
+  "matched-clinical/third/r02-f4": {
+    "device": "cpu",
+    "modality": "clinical-only",
+    "numpy": "2.1.3",
+    "python": "3.11.9",
+    "sklearn": "1.7.2",
+    "sources": {
+      "ledger.py": "dceeedd045ac12a34f4f0c15cb0aa5030ff95e0d6eb9e960569cf6cc15942f2a",
+      "restored_inputs.py": "349681919da658de07fb167529de496f82fd54abefb0aa9ab6f8a6dd9284feef",
+      "restored_rules.py": "d6bd437dfd4cb2b336134d81f61fdfc9e55bcf2e3b69abbefe1d0da8d6379801",
+      "review_clinical.py": "0bce9b49eb84ae3db4563633f7e97024d185e49c114236654f739af587dc62d3"
+    },
+    "torch": "2.11.0+cpu"
+  },
+  "matched-clinical/third/r02-f4/inner0": {
+    "arm": "third",
+    "chosen_epoch": 34,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r02-f4/inner1": {
+    "arm": "third",
+    "chosen_epoch": 32,
+    "duration": null,
+    "evaluation_size": 1525,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3049
+  },
+  "matched-clinical/third/r02-f4/inner2": {
+    "arm": "third",
+    "chosen_epoch": 39,
+    "duration": null,
+    "evaluation_size": 1524,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 3050
+  },
+  "matched-clinical/third/r02-f4/refit0": {
+    "arm": "third",
+    "chosen_epoch": 34,
+    "duration": 34,
+    "evaluation_size": 1143,
+    "seed": 20260741,
+    "signature": "b2a07b8009379e4412703ed23c50e08433079722c7ab3c564869ef7716fbf520",
+    "training_size": 4574
+  }
+}

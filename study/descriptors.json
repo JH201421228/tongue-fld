@@ -1,0 +1,19 @@
+{
+  "mask": {
+    "minimum_max_rgb": 10
+  },
+  "resize": {
+    "width": 224,
+    "height": 224
+  },
+  "summary_quantiles": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9
+  ],
+  "histogram_bins": 16,
+  "spatial_grid": 3,
+  "lbp_bins": 16
+}

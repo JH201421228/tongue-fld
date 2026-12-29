@@ -1,0 +1,7 @@
+# GPU execution amendment, 8 December 2026
+
+The tabular models, reporting and statistical analyses run on the local CPU. All neural predictions used for the study are generated on the shared B200 server. Local neural trial outputs were discarded before handoff. Preserve the local cohort IDs and nested-fold assignments byte for byte. Start every new fit from the verified ImageNet weights.
+
+For both learning rates and both input modes, train each inner model for at least 50 and at most 100 epochs. Track held-out log loss from epoch 1. At the end of epoch 50 and each later epoch, stop if the best validation loss has gone unimproved for 15 consecutive epochs, including epochs preceding epoch 50. Select the best epoch over the full observed curve, which may precede epoch 50. Refit on the complete outer training partition for the median of the three best epochs at the chosen learning rate. The refit has no validation-based stopping rule. All other statistical comparisons, folds, tuning budgets and ensemble weights follow the frozen protocol.
+
+Use one B200 at a time. Require at most 30 percent utilization and at least 24,000 MiB free for three observations spaced one minute apart on the same device. Limit the PyTorch allocator to 6.5 percent of the visible device's capacity. Use two CPU threads for the neural worker. Record device UUIDs, UTC times, training logs, dependency versions and the Git revision. Return completed evaluation outputs to the local reporting process.
