@@ -106,6 +106,7 @@ original RGB outputs. In the reporting environment run:
 python study/restored_ledger.py --grey
 python study/grey_comparison.py
 python study/grey_audit.py
+python study/grey_brier_check.py
 python study/audit_table8.py
 ```
 
@@ -119,6 +120,7 @@ commands above.
 
 ## Public outputs and boundaries
 
+- `reports/grey-fusion/brier-crosscheck.csv` reports exploratory paired Brier differences (first minus second, lower favours the first model). For each of the same 2,000 participant draws, the weighted calculation is checked by direct resampling. The intervals are conditional and unadjusted for multiple comparisons.
 - `reports/grey-fusion/matched-repetitions.csv` gives the AUROC and Brier score for each model in each of three repetitions. `paired-auroc.csv` gives mean AUROCs and paired differences with 95% percentile intervals conditional on the fitted predictions. The greyscale analysis comprises 135 inner fits and 45 refits. It is exploratory and does not identify the source of colour differences.
 - reports/extension/repeat-metrics.csv contains the first-partition brightness analysis and label permutations. The repeated colour refits are in reports/review/colour-paired.csv and colour-intervals.csv.
 - reports/article contains the recalculated performance tables. reports/restored contains aggregate fusion training and evaluation records. reports/review includes file controls, calibration and both single-input neural summaries.
