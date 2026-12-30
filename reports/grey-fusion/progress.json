@@ -1,0 +1,8 @@
+{
+  "completed_fits": 180,
+  "epochs": 10378,
+  "final_models": 45,
+  "planned_fits": 180,
+  "planned_seed_units": 45,
+  "seed_units": 45
+}

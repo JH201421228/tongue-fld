@@ -91,8 +91,35 @@ python study/review_ledger.py
 
 The article script writes fold results, operating points, calibration diagnostics, paired AUROC contrasts and referral differences under runs/manuscript/. The neural models use only repetitions 1–3. AUROCs are computed after pooling held-out predictions within each repetition, then averaged. The calibration audit uses saved inner predictions and tests agreement with the separate logistic fitting implementation. The held-out labels do not estimate the recalibration mapping.
 
+## Matched greyscale fusion and recalibration audit
+
+After running the RGB fusion and clinical-only networks, repeat the same Linux
+training loop with `study/grey_fusion.py` in place of `study/restored.py`.
+The verified 480-pixel RGB cache is converted to 8-bit luminance using the
+OpenCV RGB-to-grey convention. The single channel is replicated three times
+before the original transformations and normalisation. Geometry, clinical
+inputs, weights at initialisation, seeds, splits and selection rules are unchanged.
+Keep all 45 seed-by-split directories in `runs/grey-fusion` and retain the
+original RGB outputs. In the reporting environment run:
+
+```sh
+python study/restored_ledger.py --grey
+python study/grey_comparison.py
+python study/grey_audit.py
+python study/audit_table8.py
+```
+
+The comparison requires all 180 fits. It uses the same 2,000 resampled
+participant sets across models and repetitions. The independent audit rebuilds
+the predictions from the saved test views and checks the AUROC intervals by
+ranking the resampled observations directly. The recalibration audit checks
+the fold-specific slopes and ranks for fusion and the ensemble against the
+original held-out probabilities. It requires the outputs of the calibration
+commands above.
+
 ## Public outputs and boundaries
 
+- `reports/grey-fusion/matched-repetitions.csv` gives the AUROC and Brier score for each model in each of three repetitions. `paired-auroc.csv` gives mean AUROCs and paired differences with 95% percentile intervals conditional on the fitted predictions. The greyscale analysis comprises 135 inner fits and 45 refits. It is exploratory and does not identify the source of colour differences.
 - reports/extension/repeat-metrics.csv contains the first-partition brightness analysis and label permutations. The repeated colour refits are in reports/review/colour-paired.csv and colour-intervals.csv.
 - reports/article contains the recalculated performance tables. reports/restored contains aggregate fusion training and evaluation records. reports/review includes file controls, calibration and both single-input neural summaries.
 - Model logs, source IDs, linked assignments, individual outcomes, probabilities, photographs, pretrained parameters and trained weights are excluded from this distribution. Aggregate learning curves are included. Obtain any third-party inputs separately under their applicable terms.

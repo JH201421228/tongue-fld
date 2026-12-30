@@ -1,6 +1,7 @@
 """Check the restored nested study and export aggregate records only."""
 
 from collections import defaultdict
+from pathlib import Path
 import hashlib, json, re
 import numpy as np
 from ledger import (
@@ -34,10 +35,11 @@ def selected(rows, complete):
     return best
 
 
-def main():
+def main(grey=False):
     predictions = defaultdict(dict)
-    src = RUNS / "restored"
-    output = REPORTS / "restored"
+    experiment = "grey-fusion" if grey else "restored"
+    src = RUNS / experiment
+    output = REPORTS / experiment
     output.mkdir(parents=True, exist_ok=True)
     scores, histories, specs, hashes = [], [], {}, {}
     pooled = defaultdict(list)
@@ -46,7 +48,7 @@ def main():
     if (src / "events.tsv").exists():
         for line in (src / "events.tsv").read_text().splitlines():
             if not re.fullmatch(
-                r"[0-9TZ:-]+\t[a-f0-9]{40}\t(queue|(?:first|second|third)/r0[0-2]-f[0-4])\t(start|wait|failed|complete)\t[0-9-]+\t[0-9-]+",
+                r"[0-9TZ:-]+\t[a-f0-9]{40}\t(queue|(?:first|second|third)/r0[0-2]-f[0-4])\t(start|wait|failed|complete|exit|disk-low)\t[0-9-]+\t[0-9-]+",
                 line,
             ):
                 raise ValueError("Unrecognised queue event")
@@ -66,6 +68,20 @@ def main():
         test = OUTER[r] == f
         key = arm + "/" + tag
         env = json.loads((unit / "environment.json").read_text())
+        if grey:
+            if env.get("modality") != "grey-fusion" or env["greyscale"]["source"] != env["cache"]["sha256"]:
+                raise ValueError("Invalid greyscale provenance")
+            if env["greyscale"]["conversion"] != env["sources"]["study/grey_inputs.py"]:
+                raise ValueError("Conversion code differs from manifest")
+            for name, sha in env["sources"].items():
+                path = Path(name)
+                if (path.is_absolute() or ".." in path.parts or
+                        hashlib.sha256(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest() != sha):
+                    raise ValueError("Code or split manifest mismatch")
+            rgb = json.loads((RUNS / "restored" / arm / tag / "environment.json").read_text())
+            for field in ("cache", "backbone", "weights", "torch", "timm", "numpy", "sklearn"):
+                if env[field] != rgb[field]:
+                    raise ValueError("RGB comparison differs in " + field)
         signature = hashlib.sha256(json.dumps(env, sort_keys=True).encode()).hexdigest()
         specs[key] = env
         for spec in sorted(unit.glob("*/spec.json")):
@@ -73,7 +89,7 @@ def main():
             config = json.loads(spec.read_text())
             if config["signature"] != signature:
                 raise ValueError("Changed GPU environment")
-            if config["seed"] != SEEDS[arm] or config["arm"] != arm:
+            if config["seed"] != SEEDS[arm] or config["arm"] != ("grey-" if grey else "") + arm:
                 raise ValueError("Seed mismatch")
             is_inner = fit.name.startswith("inner")
             expected = INNER[r, f] == int(fit.name[-1]) if is_inner else test
@@ -163,7 +179,9 @@ def main():
             units += 1
     for (r, f), values in sorted(predictions.items()):
         test = OUTER[r] == f
-        if len(values) == 3:
+        if len(values) == 3 and grey:
+            values["grey_fusion"] = np.mean([values[k] for k in SEEDS], axis=0)
+        elif len(values) == 3:
             with np.load(RUNS / "primary" / f"r{r:02d}-f{f}.npz") as tree:
                 aligned(tree, test)
                 values["tree"] = tree["clinical_image"]
@@ -195,20 +213,24 @@ def main():
         if (
             progress["completed_fits"] != 180
             or progress["final_models"] != 45
-            or len(repeats) != 18
+            or len(repeats) != (12 if grey else 18)
         ):
             raise ValueError("Incomplete archive")
         summary = {}
-        for model in [*SEEDS, "tree", "fusion", "ensemble"]:
+        for model in ([*SEEDS, "grey_fusion"] if grey else [*SEEDS, "tree", "fusion", "ensemble"]):
             rows = [row for row in repeats if row["model"] == model]
             summary[model] = {k: float(np.mean([v[k] for v in rows])) for k in ("auroc", "brier")}
-        summary["paired_gain"] = {
-            key: summary["ensemble"]["auroc"] - summary[key]["auroc"] for key in ("fusion", "tree")
-        }
+        if not grey:
+            summary["paired_gain"] = {
+                key: summary["ensemble"]["auroc"] - summary[key]["auroc"] for key in ("fusion", "tree")
+            }
         save(output / "summary.json", summary)
     save(output / "progress.json", progress)
     print(progress)
 
 
 if __name__ == "__main__":
-    main()
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--grey", action="store_true")
+    main(parser.parse_args().grey)
