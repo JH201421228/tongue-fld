@@ -1,0 +1,5 @@
+model,parameters,inner_fits,refits,epochs,median_inner_seconds,median_refit_seconds,total_epoch_hours
+restored,28090146,135,45,8720,1307.0545,1234.9402,64.029237
+grey-fusion,28090146,135,45,10378,715.4217,642.4749,38.615405
+matched-image,28019042,135,45,8169,842.7507,652.2843,43.414156
+matched-clinical,21954,135,45,10719,23.2160,26.8610,1.317448

@@ -126,3 +126,14 @@ commands above.
 - reports/article contains the recalculated performance tables. reports/restored contains aggregate fusion training and evaluation records. reports/review includes file controls, calibration and both single-input neural summaries.
 - Model logs, source IDs, linked assignments, individual outcomes, probabilities, photographs, pretrained parameters and trained weights are excluded from this distribution. Aggregate learning curves are included. Obtain any third-party inputs separately under their applicable terms.
 - Training-only historical protocols explain versioned methods. Follow this README for execution. The package does not include private server automation or access credentials. It makes no claim of external validation or clinical deployment readiness.
+
+## Calibration uncertainty and neural training costs
+
+Run these commands from the repository root in the reporting environment.
+
+* Run `python study/neural_cost.py` with the public epoch logs to reproduce [neural-training-cost.csv](reports/review/neural-training-cost.csv). The calculation counts trainable scalars in one network, including affine normalisation and layer scale. It excludes the optimiser and moving-average copies. After training, add `--check-private` to compare against all 180 final state dictionaries and 720 original fit logs.
+* After generating primary and recalibrated out-of-fold probabilities, run `python study/joint_calibration.py` to reproduce [joint-calibration-intervals.csv](reports/review/joint-calibration-intervals.csv). This requires local predictions and the cohort file. Aggregate checks and timing reconstruction do not require participant data.
+
+The calibration intercept and slope are estimated jointly. For each of 2,000 draws (NumPy default_rng seed 20261208), the same participant indices are used across six rows and three repetitions. The evaluation regressions are re-estimated in each repetition, their coefficients are averaged across repetitions, and the 2.5th and 97.5th percentiles give pointwise conditional intervals. Predictive models and fold-specific recalibration functions remain fixed. The intervals exclude uncertainty from retraining. The numerical solver checks a subset against explicit row resampling.
+
+Each training time is the sum of logged epoch durations for completed fits, including inner validation. Reported medians refer to individual fits and totals sum the durations even when jobs ran concurrently. The image models used shared B200 GPUs and the clinical model used a CPU. Scheduling delays, model setup, checkpoint writes between epochs, final test inference and discarded attempts are outside these timers. Device load varied, so the times should not be used to compare throughput.
